@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting…</title>
+
+  <!-- Method 1: HTTP-equiv refresh (works even with JS disabled) -->
+  <meta http-equiv="refresh" content="0; url=https://docs.google.com/document/d/1-U0_FYLloHihMNX_BwHRO0rM9D597FZobJ61s-tgF34/edit?usp=sharing">
+
+  <!-- Method 2: JavaScript redirect (instant, preserves referrer) -->
+  <script>
+    window.location.replace("https://docs.google.com/document/d/1-U0_FYLloHihMNX_BwHRO0rM9D597FZobJ61s-tgF34/edit?usp=sharing");
+  </script>
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    .box {
+      text-align: center;
+      padding: 2rem;
+    }
+    a { color: #0066cc; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <p>Redirecting you now…</p>
+    <p>If you are not redirected automatically, <a href="https://docs.google.com/document/d/1-U0_FYLloHihMNX_BwHRO0rM9D597FZobJ61s-tgF34/edit?usp=sharing">click here</a>.</p>
+  </div>
+</body>
+</html>
